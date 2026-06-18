@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pbix
+BigData_Analysis_Dataset/
+*.csv
