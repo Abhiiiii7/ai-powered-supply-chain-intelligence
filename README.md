@@ -292,6 +292,19 @@ Features:
 Generated automatically using Python and OpenAI API.
 
 ---
+## Azure Infrastructure
+
+### Azure Blob Storage
+Raw supply-chain data was stored in Azure Blob Storage and served as the ingestion layer for the analytics platform.
+
+### Azure Data Factory
+Azure Data Factory was used to orchestrate ETL workflows and automate data movement from cloud storage into Azure SQL Database.
+
+### Pipeline Execution
+![Pipeline Success](azure_setup/pipeline-success.png)
+
+### Azure SQL Database
+Azure SQL Database served as the centralized analytics repository for reporting views and KPI generation.
 
 # AI Integration
 
